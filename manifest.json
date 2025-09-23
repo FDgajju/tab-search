@@ -2,13 +2,17 @@
   "manifest_version": 3,
   "name": "Tab Searcher",
   "version": "1.0",
-  "description": "Search and navigate to open tabs",
+  "description": "Search and navigate to open tabs Please use this combination to get search bar 👉 Ctrl + Shift + K",
   "permissions": ["tabs", "activeTab", "scripting"],
+  "icons": {
+    "48": "icons/icon50.png"
+  },
   "background": {
     "service_worker": "background.js"
   },
   "action": {
-    "default_title": "Search Tabs"
+    "default_title": "Search Tabs",
+    "default_icon": "icons/icon50.png"
   },
   "commands": {
     "_execute_action": {
